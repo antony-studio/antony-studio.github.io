@@ -21,3 +21,16 @@ chips.forEach((chip) => chip.addEventListener('click', () => {
 document.querySelectorAll('.tag').forEach((t) => t.classList.toggle('client', /client/i.test(t.textContent)));
 
 document.getElementById('year').textContent = new Date().getFullYear();
+
+// Clicking a piece opens the full-size image, unless the tile already links somewhere (a video or course).
+document.querySelectorAll('.work').forEach((w) => {
+  const img = w.querySelector('img');
+  if (!img) return;
+  const link = () => {
+    if (w.hasAttribute('href') || !img.isConnected) return;
+    w.href = img.getAttribute('src');
+    w.target = '_blank';
+    w.rel = 'noopener';
+  };
+  if (img.complete && img.naturalWidth) link(); else img.addEventListener('load', link);
+});
