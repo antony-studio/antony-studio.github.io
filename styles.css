@@ -152,3 +152,17 @@ h3 { font-size: 18px; font-weight: 600; letter-spacing: -0.015em; line-height: 1
 }
 .nowrap { white-space: nowrap; }
 [hidden] { display: none !important; }
+
+/* Viewer (opens when a piece is clicked) */
+.work { cursor: pointer; }
+.no-scroll { overflow: hidden; }
+.viewer { position: fixed; inset: 0; z-index: 50; background: rgba(46, 33, 40, .92); display: flex; align-items: center; justify-content: center; padding: 56px 72px; }
+.viewer figure { max-width: 1280px; width: 100%; }
+.viewer img { width: 100%; height: auto; max-height: calc(100vh - 160px); object-fit: contain; border-radius: 6px; background: #3A2F35; }
+.viewer figcaption { margin-top: 14px; color: #CFC6CA; font-size: 15px; }
+.viewer button { position: absolute; border: 0; background: rgba(255, 255, 255, .1); color: var(--white); cursor: pointer; border-radius: 4px; font: 28px/1 var(--sans); width: 48px; height: 48px; }
+.viewer button:hover { background: rgba(255, 255, 255, .2); }
+.v-close { top: 20px; right: 20px; }
+.v-prev { left: 16px; top: 50%; margin-top: -24px; }
+.v-next { right: 16px; top: 50%; margin-top: -24px; }
+@media (max-width: 600px) { .viewer { padding: 72px 12px; } .v-prev, .v-next { top: auto; bottom: 16px; margin: 0; } }
