@@ -56,13 +56,14 @@
       <div class="filters" role="group" aria-label="Filter work">
         <button class="chip on" data-filter="all">All</button>
         <button class="chip" data-filter="thumb">Thumbnails</button>
-        <button class="chip" data-filter="video">Video</button>
-        <button class="chip" data-filter="elearn">E-learning</button>
+        <button class="chip" data-filter="video" hidden>Video</button>
+        <button class="chip" data-filter="elearn" hidden>E-learning</button>
       </div>
 
       <!-- To add a piece: put the image in the folder shown on its tile (1280×720, .webp, under 250 KB),
            then change its title and tag (Concept or Client work). Video and e-learning tiles can link out:
            add href="https://..." to the <a class="work"> element. -->
+      <!-- Video and e-learning are hidden for now (hidden attribute). To show them again, delete " hidden" from their filter buttons and tiles. -->
       <div class="work-grid">
 <a class="work" data-cat="thumb"><figure class="tile-ph"><img src="images/thumbnails/01.webp" alt="Broke Tax · The Way Through It" loading="lazy" onerror="this.remove()"><span>images/thumbnails/01.webp</span></figure><div class="cap"><h3>Broke Tax · The Way Through It</h3><span class="tag">Own channel</span></div></a>
         <a class="work" data-cat="thumb"><figure class="tile-ph"><img src="images/thumbnails/02.webp" alt="Bottom Rung Gone · The Way Through It" loading="lazy" onerror="this.remove()"><span>images/thumbnails/02.webp</span></figure><div class="cap"><h3>Bottom Rung Gone · The Way Through It</h3><span class="tag">Own channel</span></div></a>
@@ -73,12 +74,12 @@
         <a class="work" data-cat="thumb"><figure class="tile-ph"><img src="images/thumbnails/07.webp" alt="I used only AI for 30 days" loading="lazy" onerror="this.remove()"><span>images/thumbnails/07.webp</span></figure><div class="cap"><h3>I used only AI for 30 days</h3><span class="tag">Concept</span></div></a>
         <a class="work" data-cat="thumb"><figure class="tile-ph"><img src="images/thumbnails/08.webp" alt="The $30 phone" loading="lazy" onerror="this.remove()"><span>images/thumbnails/08.webp</span></figure><div class="cap"><h3>The $30 phone</h3><span class="tag">Concept</span></div></a>
         <a class="work" data-cat="thumb"><figure class="tile-ph"><img src="images/thumbnails/09.webp" alt="Cancel these apps" loading="lazy" onerror="this.remove()"><span>images/thumbnails/09.webp</span></figure><div class="cap"><h3>Cancel these apps</h3><span class="tag">Concept</span></div></a>
-        <a class="work" data-cat="video"><figure class="tile-ph"><img src="images/video/01.webp" alt="Video 01" loading="lazy" onerror="this.remove()"><span>images/video/01.webp</span><i class="play" aria-hidden="true"></i></figure><div class="cap"><h3>Video 01</h3><span class="tag">Concept</span></div></a>
-        <a class="work" data-cat="video"><figure class="tile-ph"><img src="images/video/02.webp" alt="Video 02" loading="lazy" onerror="this.remove()"><span>images/video/02.webp</span><i class="play" aria-hidden="true"></i></figure><div class="cap"><h3>Video 02</h3><span class="tag">Concept</span></div></a>
-        <a class="work" data-cat="video"><figure class="tile-ph"><img src="images/video/03.webp" alt="Video 03" loading="lazy" onerror="this.remove()"><span>images/video/03.webp</span><i class="play" aria-hidden="true"></i></figure><div class="cap"><h3>Video 03</h3><span class="tag">Concept</span></div></a>
-        <a class="work" data-cat="elearn"><figure class="tile-ph"><img src="images/elearning/01.webp" alt="E-learning 01" loading="lazy" onerror="this.remove()"><span>images/elearning/01.webp</span></figure><div class="cap"><h3>E-learning 01</h3><span class="tag">Concept</span></div></a>
-        <a class="work" data-cat="elearn"><figure class="tile-ph"><img src="images/elearning/02.webp" alt="E-learning 02" loading="lazy" onerror="this.remove()"><span>images/elearning/02.webp</span></figure><div class="cap"><h3>E-learning 02</h3><span class="tag">Concept</span></div></a>
-        <a class="work" data-cat="elearn"><figure class="tile-ph"><img src="images/elearning/03.webp" alt="E-learning 03" loading="lazy" onerror="this.remove()"><span>images/elearning/03.webp</span></figure><div class="cap"><h3>E-learning 03</h3><span class="tag">Concept</span></div></a>
+        <a class="work" data-cat="video" hidden><figure class="tile-ph"><img src="images/video/01.webp" alt="Video 01" loading="lazy" onerror="this.remove()"><span>images/video/01.webp</span><i class="play" aria-hidden="true"></i></figure><div class="cap"><h3>Video 01</h3><span class="tag">Concept</span></div></a>
+        <a class="work" data-cat="video" hidden><figure class="tile-ph"><img src="images/video/02.webp" alt="Video 02" loading="lazy" onerror="this.remove()"><span>images/video/02.webp</span><i class="play" aria-hidden="true"></i></figure><div class="cap"><h3>Video 02</h3><span class="tag">Concept</span></div></a>
+        <a class="work" data-cat="video" hidden><figure class="tile-ph"><img src="images/video/03.webp" alt="Video 03" loading="lazy" onerror="this.remove()"><span>images/video/03.webp</span><i class="play" aria-hidden="true"></i></figure><div class="cap"><h3>Video 03</h3><span class="tag">Concept</span></div></a>
+        <a class="work" data-cat="elearn" hidden><figure class="tile-ph"><img src="images/elearning/01.webp" alt="E-learning 01" loading="lazy" onerror="this.remove()"><span>images/elearning/01.webp</span></figure><div class="cap"><h3>E-learning 01</h3><span class="tag">Concept</span></div></a>
+        <a class="work" data-cat="elearn" hidden><figure class="tile-ph"><img src="images/elearning/02.webp" alt="E-learning 02" loading="lazy" onerror="this.remove()"><span>images/elearning/02.webp</span></figure><div class="cap"><h3>E-learning 02</h3><span class="tag">Concept</span></div></a>
+        <a class="work" data-cat="elearn" hidden><figure class="tile-ph"><img src="images/elearning/03.webp" alt="E-learning 03" loading="lazy" onerror="this.remove()"><span>images/elearning/03.webp</span></figure><div class="cap"><h3>E-learning 03</h3><span class="tag">Concept</span></div></a>
       </div>
     </div>
   </section>

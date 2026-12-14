@@ -24,8 +24,10 @@ chips.forEach((chip) => chip.addEventListener('click', () => {
   history.replaceState(null, '', '#' + (NAMES[f] || 'work'));
 }));
 function fromLink() {
-  const f = LINKS[location.hash.slice(1).toLowerCase()];
+  let f = LINKS[location.hash.slice(1).toLowerCase()];
   if (!f) return;
+  const chip = document.querySelector(`.chip[data-filter="${f}"]`);
+  if (!chip || chip.hidden) f = 'all'; // a hidden section's link shows all the work
   filter(f);
   document.getElementById('work').scrollIntoView();
 }
