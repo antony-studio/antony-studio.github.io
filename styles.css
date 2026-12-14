@@ -87,6 +87,7 @@ h3 { font-size: 18px; font-weight: 600; letter-spacing: -0.015em; line-height: 1
 .work.hide { display: none; }
 .cap { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 12px; }
 .cap h3 { font-size: 16px; font-weight: 500; }
+.tag { font-family: var(--mono); font-size: 11px; color: var(--sage); white-space: nowrap; }
 
 /* Services */
 .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
