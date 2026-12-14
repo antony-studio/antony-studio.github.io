@@ -34,9 +34,6 @@ function fromLink() {
 window.addEventListener('hashchange', fromLink);
 fromLink();
 
-// "Client work" tags in sage
-document.querySelectorAll('.tag').forEach((t) => t.classList.toggle('client', /client|own channel/i.test(t.textContent)));
-
 document.getElementById('year').textContent = new Date().getFullYear();
 
 // Clicking a piece opens it in a viewer with a close button (and arrows between pieces).
