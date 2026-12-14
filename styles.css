@@ -110,7 +110,7 @@ h3 { font-size: 18px; font-weight: 600; letter-spacing: -0.015em; line-height: 1
 
 /* Contact band */
 .band { background: var(--ink); color: var(--white); padding: 96px 0; }
-.band-in { max-width: 760px; }
+.band-in > h2, .band-in > p { max-width: 760px; }
 .band p { color: #CFC6CA; font-size: 19px; margin: 16px 0 32px; }
 
 .foot { padding: 28px 0; font-size: 14px; color: var(--ink-3); }
