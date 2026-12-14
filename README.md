@@ -19,6 +19,17 @@ One static page (`index.html`, `styles.css`, `main.js`) for the Upwork work: thu
 
 Tiles with no image show a grey placeholder with the file name, so the page never looks broken.
 
+## Links to send clients
+
+Each filter has its own link. It opens the page at Work with only those pieces showing:
+
+- `https://antony-studio.github.io/#thumbnails`
+- `https://antony-studio.github.io/#video`
+- `https://antony-studio.github.io/#elearning`
+- `https://antony-studio.github.io/#work` (everything)
+
+Clicking a filter on the page also updates the address bar, so you can copy the link from there.
+
 ## Your Upwork link
 
 Paste your profile URL into `UPWORK_PROFILE` at the top of `main.js`. Until then the buttons scroll to the About section.
