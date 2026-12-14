@@ -11,7 +11,7 @@ One static page (`index.html`, `styles.css`, `main.js`) for the Upwork work: thu
    - `images/thumbnails/01.webp` … `06.webp`
    - `images/video/01.webp` … `03.webp` (a still from the video)
    - `images/elearning/01.webp` … `03.webp` (a screen from the course)
-   - The hero at the top reuses thumbnails 01–04.
+   - The stack at the top reuses thumbnails 01–03: put your three best there.
 3. In `index.html`, find the tile and change its title ("Thumbnail 01") and tag: `Concept` for practice pieces, `Client work` for paid work (it turns sage).
 4. Video or course tile with a link: add `href="https://..."` to its `<a class="work">`.
 5. More tiles: copy a whole `<a class="work" ...>…</a>` line and change the numbers.
@@ -21,7 +21,7 @@ Tiles with no image show a grey placeholder with the file name, so the page neve
 
 ## Your Upwork link
 
-Paste your profile URL into `UPWORK_PROFILE` at the top of `main.js`. Until then the buttons scroll to the contact section.
+Paste your profile URL into `UPWORK_PROFILE` at the top of `main.js`. Until then the buttons scroll to the About section.
 
 ## Check these lines before going live
 
@@ -30,7 +30,7 @@ They are written as if true. Change anything that isn't:
 - About: "years building websites and digital tools".
 - Tools: Photoshop, Premiere Pro, After Effects, Articulate.
 - How I work: "First drafts in 24 hours", "Two rounds of changes".
-- Contact: "I reply within a day".
+- About: "I reply within a day".
 
 Rules: label every piece Concept or Client work; no made-up reviews, view counts or client logos; no email or phone (Upwork doesn't allow contact details before a contract).
 

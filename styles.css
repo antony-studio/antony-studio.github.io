@@ -118,6 +118,12 @@ h3 { font-size: 18px; font-weight: 600; letter-spacing: -0.015em; line-height: 1
 .facts dt { font-size: 13px; color: var(--ink-3); }
 .facts dd { font-weight: 500; }
 
+/* Dark About section */
+.sec-dark { background: var(--ink); color: var(--white); }
+.sec-dark .about-text p { color: #CFC6CA; }
+.sec-dark .facts dt { color: #9A8E94; }
+.about-btn { margin-top: 36px; }
+
 /* Contact band */
 .band { background: var(--ink); color: var(--white); padding: 96px 0; }
 .band-in > h2, .band-in > p { max-width: 760px; }
