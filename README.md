@@ -8,11 +8,11 @@ One static page (`index.html`, `styles.css`, `main.js`) for the Upwork work: thu
 
 1. Export each image at **1280×720**, as **.webp**, under **250 KB**.
 2. Save it under the name shown on its tile:
-   - `images/thumbnails/01.webp` … `06.webp`
+   - `images/thumbnails/01.webp` … `09.webp` (01–03 The Way Through It, 04–06 documentary, 07–09 tech; briefs in `../Portfolio_Thumbnail_Briefs.md`)
    - `images/video/01.webp` … `03.webp` (a still from the video)
    - `images/elearning/01.webp` … `03.webp` (a screen from the course)
    - The stack at the top reuses thumbnails 01–03: put your three best there.
-3. In `index.html`, find the tile and change its title ("Thumbnail 01") and tag: `Concept` for practice pieces, `Client work` for paid work (it turns sage).
+3. In `index.html`, find the tile and change its title ("Thumbnail 01") and tag: `Concept` for practice pieces, `Client work` for paid work, `Own channel` for your own channel (the last two turn sage).
 4. Video or course tile with a link: add `href="https://..."` to its `<a class="work">`.
 5. More tiles: copy a whole `<a class="work" ...>…</a>` line and change the numbers.
 6. `images/share.jpg` (1200×630) is the picture shown when the link is shared. Optional.

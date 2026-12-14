@@ -33,7 +33,7 @@ window.addEventListener('hashchange', fromLink);
 fromLink();
 
 // "Client work" tags in sage
-document.querySelectorAll('.tag').forEach((t) => t.classList.toggle('client', /client/i.test(t.textContent)));
+document.querySelectorAll('.tag').forEach((t) => t.classList.toggle('client', /client|own channel/i.test(t.textContent)));
 
 document.getElementById('year').textContent = new Date().getFullYear();
 
