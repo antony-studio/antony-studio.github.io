@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antony Studio · Thumbnails, video editing and e-learning</title>
+<meta name="description" content="YouTube thumbnails, video editing and e-learning by Antony, a designer and developer in Nairobi, Kenya.">
+<meta property="og:title" content="Antony Studio">
+<meta property="og:description" content="YouTube thumbnails, video editing and e-learning, from Nairobi.">
+<meta property="og:image" content="images/share.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top">Antony <span>Studio</span></a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#process">How I work</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="btn btn-ink js-upwork" href="#contact">Hire me on Upwork</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <p class="kicker mono">Nairobi, Kenya · East Africa Time (UTC+3)</p>
+        <h1>Thumbnails people click. Videos and courses people finish.</h1>
+        <p class="lede">I design YouTube thumbnails, edit videos and build e-learning courses. Clear briefs, fast first drafts, and files you can use straight away.</p>
+        <div class="actions">
+          <a class="btn btn-sage btn-lg" href="#work">See the work</a>
+          <a class="btn btn-line btn-lg js-upwork" href="#contact">Hire me on Upwork</a>
+        </div>
+      </div>
+      <div class="hero-grid" aria-hidden="true">
+        <figure class="tile-ph"><img src="images/thumbnails/01.webp" alt="" onerror="this.remove()"><span>Thumbnail 01</span></figure>
+        <figure class="tile-ph"><img src="images/thumbnails/02.webp" alt="" onerror="this.remove()"><span>Thumbnail 02</span></figure>
+        <figure class="tile-ph"><img src="images/thumbnails/03.webp" alt="" onerror="this.remove()"><span>Thumbnail 03</span></figure>
+        <figure class="tile-ph"><img src="images/thumbnails/04.webp" alt="" onerror="this.remove()"><span>Thumbnail 04</span></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Work</h2>
+        <p>Each piece is marked <b>Client work</b> or <b>Concept</b>, so you know which is which.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter work">
+        <button class="chip on" data-filter="all">All</button>
+        <button class="chip" data-filter="thumb">Thumbnails</button>
+        <button class="chip" data-filter="video">Video</button>
+        <button class="chip" data-filter="elearn">E-learning</button>
+      </div>
+
+      <!-- To add a piece: put the image in the folder shown on its tile (1280×720, .webp, under 250 KB),
+           then change its title and tag (Concept or Client work). Video and e-learning tiles can link out:
+           add href="https://..." to the <a class="work"> element. -->
+      <div class="work-grid">
+        <a class="work" data-cat="thumb"><figure class="tile-ph"><img src="images/thumbnails/01.webp" alt="Thumbnail 01" loading="lazy" onerror="this.remove()"><span>images/thumbnails/01.webp</span></figure><div class="cap"><h3>Thumbnail 01</h3><span class="tag">Concept</span></div></a>
+        <a class="work" data-cat="thumb"><figure class="tile-ph"><img src="images/thumbnails/02.webp" alt="Thumbnail 02" loading="lazy" onerror="this.remove()"><span>images/thumbnails/02.webp</span></figure><div class="cap"><h3>Thumbnail 02</h3><span class="tag">Concept</span></div></a>
+        <a class="work" data-cat="thumb"><figure class="tile-ph"><img src="images/thumbnails/03.webp" alt="Thumbnail 03" loading="lazy" onerror="this.remove()"><span>images/thumbnails/03.webp</span></figure><div class="cap"><h3>Thumbnail 03</h3><span class="tag">Concept</span></div></a>
+        <a class="work" data-cat="thumb"><figure class="tile-ph"><img src="images/thumbnails/04.webp" alt="Thumbnail 04" loading="lazy" onerror="this.remove()"><span>images/thumbnails/04.webp</span></figure><div class="cap"><h3>Thumbnail 04</h3><span class="tag">Concept</span></div></a>
+        <a class="work" data-cat="thumb"><figure class="tile-ph"><img src="images/thumbnails/05.webp" alt="Thumbnail 05" loading="lazy" onerror="this.remove()"><span>images/thumbnails/05.webp</span></figure><div class="cap"><h3>Thumbnail 05</h3><span class="tag">Concept</span></div></a>
+        <a class="work" data-cat="thumb"><figure class="tile-ph"><img src="images/thumbnails/06.webp" alt="Thumbnail 06" loading="lazy" onerror="this.remove()"><span>images/thumbnails/06.webp</span></figure><div class="cap"><h3>Thumbnail 06</h3><span class="tag">Concept</span></div></a>
+        <a class="work" data-cat="video"><figure class="tile-ph"><img src="images/video/01.webp" alt="Video 01" loading="lazy" onerror="this.remove()"><span>images/video/01.webp</span><i class="play" aria-hidden="true"></i></figure><div class="cap"><h3>Video 01</h3><span class="tag">Concept</span></div></a>
+        <a class="work" data-cat="video"><figure class="tile-ph"><img src="images/video/02.webp" alt="Video 02" loading="lazy" onerror="this.remove()"><span>images/video/02.webp</span><i class="play" aria-hidden="true"></i></figure><div class="cap"><h3>Video 02</h3><span class="tag">Concept</span></div></a>
+        <a class="work" data-cat="video"><figure class="tile-ph"><img src="images/video/03.webp" alt="Video 03" loading="lazy" onerror="this.remove()"><span>images/video/03.webp</span><i class="play" aria-hidden="true"></i></figure><div class="cap"><h3>Video 03</h3><span class="tag">Concept</span></div></a>
+        <a class="work" data-cat="elearn"><figure class="tile-ph"><img src="images/elearning/01.webp" alt="E-learning 01" loading="lazy" onerror="this.remove()"><span>images/elearning/01.webp</span></figure><div class="cap"><h3>E-learning 01</h3><span class="tag">Concept</span></div></a>
+        <a class="work" data-cat="elearn"><figure class="tile-ph"><img src="images/elearning/02.webp" alt="E-learning 02" loading="lazy" onerror="this.remove()"><span>images/elearning/02.webp</span></figure><div class="cap"><h3>E-learning 02</h3><span class="tag">Concept</span></div></a>
+        <a class="work" data-cat="elearn"><figure class="tile-ph"><img src="images/elearning/03.webp" alt="E-learning 03" loading="lazy" onerror="this.remove()"><span>images/elearning/03.webp</span></figure><div class="cap"><h3>E-learning 03</h3><span class="tag">Concept</span></div></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="sec sec-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Services</h2>
+        <p>Three things, done well.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <p class="num mono">01</p>
+          <h3>YouTube thumbnails</h3>
+          <p>Thumbnails built around one clear idea: a face, a word, a contrast that reads at phone size. Two directions to choose from, then refined.</p>
+          <ul><li>Photoshop source files</li><li>Versions for Shorts and A/B tests</li><li>Series templates for regular uploads</li></ul>
+        </article>
+        <article class="card">
+          <p class="num mono">02</p>
+          <h3>Video editing</h3>
+          <p>Long-form YouTube edits, Shorts and Reels, explainers and simple motion graphics. Pacing, captions, sound and colour handled.</p>
+          <ul><li>Premiere Pro and After Effects</li><li>Captions and lower thirds</li><li>Cut-downs for every platform</li></ul>
+        </article>
+        <article class="card">
+          <p class="num mono">03</p>
+          <h3>E-learning</h3>
+          <p>Courses people actually finish: short modules, clear visuals and checks that test understanding, not memory.</p>
+          <ul><li>Articulate Storyline and Rise</li><li>SCORM packages for any LMS</li><li>Turning slides and manuals into courses</li></ul>
+        </article>
+      </div>
+      <p class="also">Also available: <b>B2B lead research</b>, building clean, checked lists of decision makers for outreach.</p>
+    </div>
+  </section>
+
+  <section id="process" class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>How I work</h2>
+      </div>
+      <ol class="process">
+        <li><span class="mono">01</span><h3>Brief</h3><p>You share the video, the audience and what a win looks like. I ask the questions that matter, once.</p></li>
+        <li><span class="mono">02</span><h3>First drafts in 24 hours</h3><p>Two directions for thumbnails, a first cut for video, a storyboard for courses.</p></li>
+        <li><span class="mono">03</span><h3>Two rounds of changes</h3><p>Clear feedback, quick turnaround. Small fixes after that are fine too.</p></li>
+        <li><span class="mono">04</span><h3>Files you own</h3><p>Final exports plus source files, named and organised so your team can reuse them.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="about" class="sec sec-white">
+    <div class="wrap about-in">
+      <div>
+        <h2>About</h2>
+      </div>
+      <div class="about-text">
+        <p>I'm Antony, a designer and developer based in Nairobi, Kenya. I've spent years building websites and digital tools, and I bring the same care for detail to every thumbnail, edit and course.</p>
+        <p>I work on East Africa Time (UTC+3). That covers the whole UK and European working day, and mornings on the US East Coast, so feedback rarely waits long.</p>
+        <dl class="facts">
+          <div><dt>Based in</dt><dd>Nairobi, Kenya</dd></div>
+          <div><dt>Time zone</dt><dd class="mono">UTC+3</dd></div>
+          <div><dt>Tools</dt><dd>Photoshop, Premiere Pro, After Effects, Articulate</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="band">
+    <div class="wrap band-in">
+      <h2>Have a video, a channel or a course in mind?</h2>
+      <p>Send me a message on Upwork with a link and a line about what you need. I reply within a day.</p>
+      <a class="btn btn-sage btn-lg js-upwork" href="#contact">Message me on Upwork</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>© <span id="year">2026</span> Antony Studio</span>
+    <span class="mono">Nairobi · UTC+3</span>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
