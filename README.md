@@ -1,6 +1,6 @@
 # Antony Studio portfolio
 
-Status: built 14 Dec 2026, placeholders only, not yet online.
+Status: online at https://antony-studio.github.io since 14 Dec 2026. Thumbnails 01–03 filled, 04–09 still placeholders; video and e-learning hidden. Not shared yet.
 
 One static page (`index.html`, `styles.css`, `main.js`) for the Upwork work: thumbnails, video editing, e-learning. Same look as heligonsystems.com. No build step.
 
