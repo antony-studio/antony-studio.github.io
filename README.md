@@ -1,6 +1,6 @@
 # Antony Studio portfolio
 
-Status: online at https://antony-studio.github.io since 14 Dec 2026. Thumbnails 01–03 filled, 04–09 still placeholders; video and e-learning hidden. Not shared yet.
+Status: online at https://antony-studio.github.io since 14 Dec 2026. Updated 18 Dec: Work shows 6 thumbnail redesign cases (Gilded Metropolis, Absolute Mysteries, My Andy Buck, Jaliyah Kreationz, TechXplainer, jane <3; jane has version A only). Own-channel tiles removed for now (files kept in images/thumbnails/01–03.webp). Video and e-learning hidden.
 
 One static page (`index.html`, `styles.css`, `main.js`) for the Upwork work: thumbnails, video editing, e-learning. Same look as heligonsystems.com. No build step.
 
@@ -8,10 +8,11 @@ One static page (`index.html`, `styles.css`, `main.js`) for the Upwork work: thu
 
 1. Export each image at **1280×720**, as **.webp**, under **250 KB**.
 2. Save it under the name shown on its tile:
-   - `images/thumbnails/01.webp` … `09.webp` (01–03 The Way Through It, 04–06 documentary, 07–09 tech; briefs in `../Portfolio_Thumbnail_Briefs.md`)
+   - `images/thumbnails/01.webp` … `03.webp` (The Way Through It, not shown on the page for now)
+   - Redesign cases: `images/thumbnails/redesigns/<channel>-before.webp`, `-a.webp`, `-b.webp` (plan in `../Portfolio_Thumbnail_Briefs.md`, picks in `../Thumbnail_Redesign_Shortlist.md`). In `index.html`, copy the whole `<article class="work case">` block, change the channel, video title, image names and the two notes. Keep the "Redesign concept" tag.
    - `images/video/01.webp` … `03.webp` (a still from the video)
    - `images/elearning/01.webp` … `03.webp` (a screen from the course)
-   - The stack at the top reuses thumbnails 01–03: put your three best there.
+   - The stack at the top uses three redesign images (set in `index.html`, `.tile-ph s1`–`s3`): put your three best there.
 3. In `index.html`, find the tile and change its title. The small tag after it is the niche (Explainer, Documentary, Tech review).
 4. Video or course tile with a link: add `href="https://..."` to its `<a class="work">`.
 5. More tiles: copy a whole `<a class="work" ...>…</a>` line and change the numbers.

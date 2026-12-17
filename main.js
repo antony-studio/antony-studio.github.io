@@ -51,14 +51,18 @@ const vImg = box.querySelector('img'), vCap = box.querySelector('figcaption');
 let list = [], at = 0, opener = null;
 
 function viewable() {
-  return [...document.querySelectorAll('.work')].filter((w) => !w.hidden && !w.classList.contains('hide') && !w.hasAttribute('href') && w.querySelector('img')?.naturalWidth > 0);
+  // Plain tiles, plus each image inside a redesign case (before, A, B).
+  return [...document.querySelectorAll('.work:not(.case), .case .shot')].filter((w) => {
+    const tile = w.closest('.work');
+    return !tile.hidden && !tile.classList.contains('hide') && !w.hasAttribute('href') && w.querySelector('img')?.naturalWidth > 0;
+  });
 }
 function show(i) {
   at = (i + list.length) % list.length;
   const w = list[at], img = w.querySelector('img');
   vImg.src = img.getAttribute('src');
   vImg.alt = img.alt;
-  vCap.textContent = w.querySelector('h3').textContent;
+  vCap.textContent = w.dataset.cap ? w.closest('.case').querySelector('h3').textContent + ' · ' + w.dataset.cap : w.querySelector('h3').textContent;
   box.querySelector('.v-prev').hidden = box.querySelector('.v-next').hidden = list.length < 2;
 }
 function open(w) {
@@ -74,7 +78,7 @@ function close() {
   document.body.classList.remove('no-scroll');
   if (opener) opener.focus();
 }
-document.querySelectorAll('.work').forEach((w) => {
+document.querySelectorAll('.work:not(.case), .case .shot').forEach((w) => {
   if (w.hasAttribute('href')) return;
   w.tabIndex = 0;
   w.addEventListener('click', (e) => { if (w.querySelector('img')) { e.preventDefault(); open(w); } });

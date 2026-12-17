@@ -165,3 +165,26 @@ h3 { font-size: 18px; font-weight: 600; letter-spacing: -0.015em; line-height: 1
 .v-prev { left: 16px; top: 50%; margin-top: -24px; }
 .v-next { right: 16px; top: 50%; margin-top: -24px; }
 @media (max-width: 600px) { .viewer { padding: 72px 12px; } .v-prev, .v-next { top: auto; bottom: 16px; margin: 0; } }
+
+/* Redesign case: before, then the new versions, full width */
+.case { grid-column: 1 / -1; cursor: default; background: var(--white); border-radius: 8px; padding: 28px; }
+.case-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+.case-head h3 { font-family: var(--serif); font-size: 26px; font-weight: 500; letter-spacing: -0.02em; }
+.case-video { margin-top: 4px; font-size: 15px; color: var(--ink-3); }
+.case-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 16px; margin-top: 28px; align-items: start; }
+.grp { position: relative; border: 1px solid #CFC6C2; border-radius: 8px; padding: 22px 14px 14px; }
+.grp-after { border: 2px solid var(--sage); padding: 21px 13px 13px; }
+.grp-lab { position: absolute; top: -11px; left: 12px; background: var(--white); padding: 0 8px; font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); }
+.grp-after .grp-lab { color: var(--sage); }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.ver { display: block; margin-top: 6px; font-family: var(--mono); font-size: 11px; color: var(--ink-3); }
+.case .shot { cursor: zoom-in; }
+.case .shot img { transition: transform .3s; }
+.case .shot:hover img { transform: scale(1.03); }
+@media (max-width: 960px) { .case-row { grid-template-columns: 1fr; gap: 24px; } }
+@media (max-width: 600px) { .case { padding: 18px; } .pair { grid-template-columns: 1fr; } }
+.pts { list-style: none; padding: 0; margin: 14px 0 0; font-size: 15px; color: var(--ink-2); }
+.pts li { position: relative; padding-left: 16px; }
+.pts li::before { content: ''; position: absolute; left: 0; top: 10px; width: 6px; height: 6px; border-radius: 50%; background: var(--ink-3); }
+.grp-after .pts li::before { background: var(--sage); }
+.case .shot { box-shadow: 0 0 0 1px #E2DBD7; }

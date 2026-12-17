@@ -40,9 +40,9 @@
         </div>
       </div>
       <div class="stack" aria-hidden="true">
-        <figure class="tile-ph s1"><img src="images/thumbnails/01.webp" alt="" onerror="this.remove()"><span>Thumbnail 01</span></figure>
-        <figure class="tile-ph s2"><img src="images/thumbnails/02.webp" alt="" onerror="this.remove()"><span>Thumbnail 02</span></figure>
-        <figure class="tile-ph s3"><img src="images/thumbnails/03.webp" alt="" onerror="this.remove()"><span>Thumbnail 03</span></figure>
+        <figure class="tile-ph s1"><img src="images/thumbnails/redesigns/gilded-b.webp" alt="" onerror="this.remove()"><span>Thumbnail 01</span></figure>
+        <figure class="tile-ph s2"><img src="images/thumbnails/redesigns/absolute-a.webp" alt="" onerror="this.remove()"><span>Thumbnail 02</span></figure>
+        <figure class="tile-ph s3"><img src="images/thumbnails/redesigns/andy-a.webp" alt="" onerror="this.remove()"><span>Thumbnail 03</span></figure>
       </div>
     </div>
   </section>
@@ -51,7 +51,7 @@
     <div class="wrap">
       <div class="sec-head">
         <h2>Work</h2>
-        <p>Recent YouTube thumbnails across three channels. Click one to see it full size.</p>
+        <p>Redesigns of real YouTube thumbnails: the channel’s current thumbnail next to my versions. Click any image to see it full size.</p>
       </div>
       <div class="filters" role="group" aria-label="Filter work">
         <button class="chip on" data-filter="all">All</button>
@@ -65,15 +65,127 @@
            add href="https://..." to the <a class="work"> element. -->
       <!-- Video and e-learning are hidden for now (hidden attribute). To show them again, delete " hidden" from their filter buttons and tiles. -->
       <div class="work-grid">
-<a class="work" data-cat="thumb"><figure class="tile-ph"><img src="images/thumbnails/01.webp" alt="Broke Tax" onerror="this.remove()"><span>images/thumbnails/01.webp</span></figure><div class="cap"><h3>Broke Tax</h3><span class="tag">Explainer</span></div></a>
-        <a class="work" data-cat="thumb"><figure class="tile-ph"><img src="images/thumbnails/02.webp" alt="Out of Reach" onerror="this.remove()"><span>images/thumbnails/02.webp</span></figure><div class="cap"><h3>Out of Reach</h3><span class="tag">Explainer</span></div></a>
-        <a class="work" data-cat="thumb"><figure class="tile-ph"><img src="images/thumbnails/03.webp" alt="One More Spin" onerror="this.remove()"><span>images/thumbnails/03.webp</span></figure><div class="cap"><h3>One More Spin</h3><span class="tag">Explainer</span></div></a>
-        <a class="work" data-cat="thumb"><figure class="tile-ph"><img src="images/thumbnails/04.webp" alt="The ship with no one on board" onerror="this.remove()"><span>images/thumbnails/04.webp</span></figure><div class="cap"><h3>The ship with no one on board</h3><span class="tag">Documentary</span></div></a>
-        <a class="work" data-cat="thumb"><figure class="tile-ph"><img src="images/thumbnails/05.webp" alt="The heist never solved" onerror="this.remove()"><span>images/thumbnails/05.webp</span></figure><div class="cap"><h3>The heist never solved</h3><span class="tag">Documentary</span></div></a>
-        <a class="work" data-cat="thumb"><figure class="tile-ph"><img src="images/thumbnails/06.webp" alt="Why Rome really fell" onerror="this.remove()"><span>images/thumbnails/06.webp</span></figure><div class="cap"><h3>Why Rome really fell</h3><span class="tag">Documentary</span></div></a>
-        <a class="work" data-cat="thumb"><figure class="tile-ph"><img src="images/thumbnails/07.webp" alt="I used only AI for 30 days" onerror="this.remove()"><span>images/thumbnails/07.webp</span></figure><div class="cap"><h3>I used only AI for 30 days</h3><span class="tag">Tech review</span></div></a>
-        <a class="work" data-cat="thumb"><figure class="tile-ph"><img src="images/thumbnails/08.webp" alt="The $30 phone" onerror="this.remove()"><span>images/thumbnails/08.webp</span></figure><div class="cap"><h3>The $30 phone</h3><span class="tag">Tech review</span></div></a>
-        <a class="work" data-cat="thumb"><figure class="tile-ph"><img src="images/thumbnails/09.webp" alt="Cancel these apps" onerror="this.remove()"><span>images/thumbnails/09.webp</span></figure><div class="cap"><h3>Cancel these apps</h3><span class="tag">Tech review</span></div></a>
+        <!-- Redesign case: copy this whole <article> for the next channel. Images go in images/thumbnails/redesigns/ (1280×720 .webp). -->
+        <article class="work case" data-cat="thumb">
+          <div class="case-head">
+            <h3>Gilded Metropolis</h3>
+            <span class="tag">Documentary · Redesign concept</span>
+          </div>
+          <p class="case-video">Video: “The Dark Story of the Rich Men’s Club That Drowned a Steel Town”</p>
+          <div class="case-row">
+            <div class="grp grp-before"><span class="grp-lab">Before</span>
+              <figure class="tile-ph shot" data-cap="Before: the channel’s current thumbnail"><img src="images/thumbnails/redesigns/gilded-before.webp" alt="Current thumbnail: a sunny old street with the words The Dark Story of Johnson Town" onerror="this.remove()"></figure>
+              <ul class="pts"><li>Repeats the title</li><li>Text under the timestamp</li><li>“Johnstown” misspelt</li><li>A sunny scene for a “dark story”</li></ul>
+            </div>
+            <div class="grp grp-after"><span class="grp-lab">After</span>
+              <div class="pair">
+                <div><figure class="tile-ph shot" data-cap="After, version A: the place"><img src="images/thumbnails/redesigns/gilded-a.webp" alt="Redesign A: flood survivors standing in water in front of the giant word Johnstown" onerror="this.remove()"></figure><span class="ver">A · the place</span></div>
+                <div><figure class="tile-ph shot" data-cap="After, version B: the scandal"><img src="images/thumbnails/redesigns/gilded-b.webp" alt="Redesign B: a dam bursting below a glowing clubhouse, with the words They were warned" onerror="this.remove()"></figure><span class="ver">B · the scandal</span></div>
+              </div>
+              <ul class="pts"><li>One clear subject</li><li>A hook that adds to the title</li><li>A tests the place, B the scandal</li></ul>
+            </div>
+          </div>
+        </article>
+        <article class="work case" data-cat="thumb">
+          <div class="case-head">
+            <h3>Absolute Mysteries</h3>
+            <span class="tag">True crime · Redesign concept</span>
+          </div>
+          <p class="case-video">Video: “The Disappearance of Peter Falconio Explained”</p>
+          <div class="case-row">
+            <div class="grp grp-before"><span class="grp-lab">Before</span>
+              <figure class="tile-ph shot" data-cap="Before: the channel’s current thumbnail"><img src="images/thumbnails/redesigns/absolute-before.webp" alt="Current thumbnail: a man talking in an office, no text" onerror="this.remove()"></figure>
+              <ul class="pts"><li>A random interview frame</li><li>No text, no hook</li><li>Nothing says which case</li></ul>
+            </div>
+            <div class="grp grp-after"><span class="grp-lab">After</span>
+              <div class="pair">
+                <div><figure class="tile-ph shot" data-cap="After, version A: the mystery"><img src="images/thumbnails/redesigns/absolute-a.webp" alt="Redesign A: an orange campervan abandoned on an empty outback highway at night, with the words Never found" onerror="this.remove()"></figure><span class="ver">A · the mystery</span></div>
+                <div><figure class="tile-ph shot" data-cap="After, version B: the witness"><img src="images/thumbnails/redesigns/absolute-b.webp" alt="Redesign B: a woman seen from behind looking down the road at the van, with the words One witness" onerror="this.remove()"></figure><span class="ver">B · the witness</span></div>
+              </div>
+              <ul class="pts"><li>One haunting scene, no real faces</li><li>Two words that add to the title</li><li>A tests the mystery, B the witness</li></ul>
+            </div>
+          </div>
+        </article>
+        <article class="work case" data-cat="thumb">
+          <div class="case-head">
+            <h3>My Andy Buck</h3>
+            <span class="tag">Tech · Redesign concept</span>
+          </div>
+          <p class="case-video">Video: “Unlock 4 Hidden Android Settings You Should Be Using NOW”</p>
+          <div class="case-row">
+            <div class="grp grp-before"><span class="grp-lab">Before</span>
+              <figure class="tile-ph shot" data-cap="Before: the channel’s current thumbnail"><img src="images/thumbnails/redesigns/andy-before.webp" alt="Current thumbnail: a long green sentence with a spelling mistake beside a settings screen and the host pointing" onerror="this.remove()"></figure>
+              <ul class="pts"><li>“Should” misspelt</li><li>A 12-word sentence, hard to read</li><li>The settings text is too small</li></ul>
+            </div>
+            <div class="grp grp-after"><span class="grp-lab">After</span>
+              <div class="pair">
+                <div><figure class="tile-ph shot" data-cap="After, version A: the setting"><img src="images/thumbnails/redesigns/andy-a.webp" alt="Redesign A: a hand switching on a glowing green toggle on a phone, with the words Turn this on" onerror="this.remove()"></figure><span class="ver">A · the setting</span></div>
+                <div><figure class="tile-ph shot" data-cap="After, version B: the payoff"><img src="images/thumbnails/redesigns/andy-b.webp" alt="Redesign B: an amazed presenter holding a phone showing a green Wi-Fi symbol, with the words Faster Wi-Fi" onerror="this.remove()"></figure><span class="ver">B · the payoff</span></div>
+              </div>
+              <ul class="pts"><li>One big toggle you can read on a phone</li><li>Three words, not a sentence</li><li>A tests the action, B the result</li></ul>
+            </div>
+          </div>
+        </article>
+        <article class="work case" data-cat="thumb">
+          <div class="case-head">
+            <h3>Jaliyah Kreationz</h3>
+            <span class="tag">Budgeting · Redesign concept</span>
+          </div>
+          <p class="case-video">Video: “Biweekly Paychecks Are Why You Feel Broke — Here’s How to Budget Weekly”</p>
+          <div class="case-row">
+            <div class="grp grp-before"><span class="grp-lab">Before</span>
+              <figure class="tile-ph shot" data-cap="Before: the channel’s current thumbnail"><img src="images/thumbnails/redesigns/jaliyah-before.webp" alt="Current thumbnail: a long white serif sentence over a pink calculator and planner" onerror="this.remove()"></figure>
+              <ul class="pts"><li>17 words of thin text</li><li>White on pale pink, hard to read</li><li>Nothing to look at first</li></ul>
+            </div>
+            <div class="grp grp-after"><span class="grp-lab">After</span>
+              <div class="pair">
+                <div><figure class="tile-ph shot" data-cap="After, version A: the problem"><img src="images/thumbnails/redesigns/jaliyah-a.webp" alt="Redesign A: a pink calendar with two paydays circled, with the words Broke by week 2?" onerror="this.remove()"></figure><span class="ver">A · the problem</span></div>
+                <div><figure class="tile-ph shot" data-cap="After, version B: the fix"><img src="images/thumbnails/redesigns/jaliyah-b.webp" alt="Redesign B: four pink cash envelopes labelled week 1 to 4, with the words Budget weekly" onerror="this.remove()"></figure><span class="ver">B · the fix</span></div>
+              </div>
+              <ul class="pts"><li>Keeps her pink brand, now readable</li><li>One subject, a few strong words</li><li>A tests the problem, B the fix</li></ul>
+            </div>
+          </div>
+        </article>
+        <article class="work case" data-cat="thumb">
+          <div class="case-head">
+            <h3>TechXplainer</h3>
+            <span class="tag">Tech · Redesign concept</span>
+          </div>
+          <p class="case-video">Video: “Every Smartphone Security Myth you still Believe”</p>
+          <div class="case-row">
+            <div class="grp grp-before"><span class="grp-lab">Before</span>
+              <figure class="tile-ph shot" data-cap="Before: the channel’s current thumbnail"><img src="images/thumbnails/redesigns/techx-before.webp" alt="Current thumbnail: a grid of eight small round phone icons with tiny captions" onerror="this.remove()"></figure>
+              <ul class="pts"><li>Eight equal circles, nothing stands out</li><li>No header saying “myth”</li><li>A caption under the timestamp</li></ul>
+            </div>
+            <div class="grp grp-after"><span class="grp-lab">After</span>
+              <div class="pair">
+                <div><figure class="tile-ph shot" data-cap="After, version A: their format, fixed"><img src="images/thumbnails/redesigns/techx-b.webp" alt="Redesign A: a header reading Security myths above four large phone icons, one stamped Myth" onerror="this.remove()"></figure><span class="ver">A · their format, fixed</span></div>
+                <div><figure class="tile-ph shot" data-cap="After, version B: a new look"><img src="images/thumbnails/redesigns/techx-a.webp" alt="Redesign B: a phone on a bedside table at night showing an incognito icon, with the words You feel safe" onerror="this.remove()"></figure><span class="ver">B · a new look</span></div>
+              </div>
+              <ul class="pts"><li>A: the grid their viewers click, made readable</li><li>B: a hook instead of a list</li><li>A is the safe change, B tests a new look</li></ul>
+            </div>
+          </div>
+        </article>
+        <!-- jane: B (Closet glow-up) still to come; add it as a second <div> in .pair and update the last bullet. -->
+        <article class="work case" data-cat="thumb">
+          <div class="case-head">
+            <h3>jane &lt;3</h3>
+            <span class="tag">Lifestyle · Redesign concept</span>
+          </div>
+          <p class="case-video">Video: “Spring closet makeover: huge clothing haul, thrifting, organising my closet”</p>
+          <div class="case-row">
+            <div class="grp grp-before"><span class="grp-lab">Before</span>
+              <figure class="tile-ph shot" data-cap="Before: the channel’s current thumbnail"><img src="images/thumbnails/redesigns/jane-before.webp" alt="Current thumbnail: a busy collage of clothes and a mirror selfie with a pale pink title" onerror="this.remove()"></figure>
+              <ul class="pts"><li>Pale pink title on pink clothes</li><li>Nine tiny labels, two brand logos</li><li>Nothing stands out first</li></ul>
+            </div>
+            <div class="grp grp-after"><span class="grp-lab">After</span>
+              <div class="pair">
+                <div><figure class="tile-ph shot" data-cap="After, version A: her collage, fixed"><img src="images/thumbnails/redesigns/jane-a.webp" alt="Redesign A: a scrapbook collage with a woman holding up a floral dress and the words Spring wardrobe on paper strips" onerror="this.remove()"></figure><span class="ver">A · her collage, fixed</span></div>
+              </div>
+              <ul class="pts"><li>Keeps her scrapbook style</li><li>One hero, one readable title</li><li>One palette, stickers kept to the corners</li></ul>
+            </div>
+          </div>
+        </article>
         <a class="work" data-cat="video" hidden><figure class="tile-ph"><img src="images/video/01.webp" alt="Video 01" onerror="this.remove()"><span>images/video/01.webp</span><i class="play" aria-hidden="true"></i></figure><div class="cap"><h3>Video 01</h3></div></a>
         <a class="work" data-cat="video" hidden><figure class="tile-ph"><img src="images/video/02.webp" alt="Video 02" onerror="this.remove()"><span>images/video/02.webp</span><i class="play" aria-hidden="true"></i></figure><div class="cap"><h3>Video 02</h3></div></a>
         <a class="work" data-cat="video" hidden><figure class="tile-ph"><img src="images/video/03.webp" alt="Video 03" onerror="this.remove()"><span>images/video/03.webp</span><i class="play" aria-hidden="true"></i></figure><div class="cap"><h3>Video 03</h3></div></a>
