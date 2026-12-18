@@ -1,6 +1,6 @@
 # Antony Studio portfolio
 
-Status: online at https://antony-studio.github.io since 14 Dec 2026. Updated 18 Dec: Work shows 6 thumbnail redesign cases (Gilded Metropolis, Absolute Mysteries, My Andy Buck, Jaliyah Kreationz, TechXplainer, jane <3; jane has version A only). Own-channel tiles removed for now (files kept in images/thumbnails/01–03.webp). Video and e-learning hidden.
+Status: online at https://antony-studio.github.io since 14 Dec 2026. Updated 18 Dec: Work shows 6 thumbnail redesign cases (Gilded Metropolis, Absolute Mysteries, My Andy Buck, Jaliyah Kreationz, TechXplainer, jane <3). Own-channel tiles removed for now (files kept in images/thumbnails/01–03.webp). Video and e-learning hidden.
 
 One static page (`index.html`, `styles.css`, `main.js`) for the Upwork work: thumbnails, video editing, e-learning. Same look as heligonsystems.com. No build step.
 
